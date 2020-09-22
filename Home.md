@@ -1,4 +1,4 @@
-ESP8266 based AC control relay with built in real time clock and alarm option.
+![SwitchBinary](https://github.com/yogeshiggalore/SwitchBinaryV1/blob/master/Documents/IMG_20200704_134637.jpg)ESP8266 based AC control relay with built in real time clock and alarm option.
 
 Features included in this product:
 1. 230V AC switch supports up to 30 Amps current.
